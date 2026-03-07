@@ -1,0 +1,526 @@
+/* 1) Selector PADRE */
+  /*  -- es para declarar variable */
+
+:root{ 
+    --colorPrimario: #EC111A;
+    --colorSecundario: #082BA5;
+    --colorTerceario: #007BDF;
+    --colorSombras: #282d31;
+    --colorParrafos: #53575a;
+    --colorBordes: #DFE0E0;
+    --colorWhatsApp:#25D366;
+}
+
+/* Seletor UNIVERSAL */ 
+      /*--POR DEFECTO en el navegador y el contenido de tu web hay un ESPACIO DE 5px de separación*/
+*{
+    padding: 0;   /* Margen Interno*/
+    margin: 0;  /* Margen Externo , con el cero no hay nada ahora*/
+    box-sizing: border-box; /* evita aue se desborde cuando usamos contenido , evita q apraresc una barra Horizontal    */
+}
+
+/* CENTRAR EN EL MEDIO EL FORMULARIO O CONTENIDO
+body{  me centrae l formulario, lo que esta dentro del body
+    margin:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; tamaño de altura de la ventana
+}
+
+article.container{  me centra el formulario, lo que esta dentro del container
+     display: flex;
+     place-items: center;
+     min-height: 100vh;
+}*/
+
+
+
+/* FORMULARIO CONTACTO*/
+
+article.containerContactos{
+  margin:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /*tamaño de altura de la ventana*/
+}
+
+/*FIN DEL FORMULARIO CONTACTO*/
+
+
+/*Icono de Whasap Estatico */
+.icono-whastapp{
+    font-size: 2em; /*tamaño*/
+    position: fixed; /*fijo a pantalla*/
+    bottom: 2em; /* posicion de abajo*/
+    left: .2em; /*izquierda */
+    background-color: var(--colorWhatsApp);
+    padding: .2em;  /* Crece por dentro*/
+    border-radius: 100%;  /*redondea la sesquinas*/
+    color: #fff;   /*color del icono */
+    box-shadow: 4px 0px 8px var(--colorSombras);  /*sombra y modelo de caja, tiene 4 argumentos*/
+}
+
+.icono-whastapp:hover{ /*seudoclase para cambiar de color*/ 
+    background-color: #128C7E;
+}
+/*Fin del Icono WHASAP*/
+/*-----------------------------------------------------------*/
+
+/*-----------------------------------------------------------*/
+/*Inicio de MENU DE NAVEGACION*/
+/*-----------------------------------------------------------*/
+header{
+  background-color: #fff; /*pinta, rellena la etiqueta header*/
+  position:fixed; /*Menu Navegacion Posicionado (Fijado) arriba*/
+  top:0; /*Indico donde quiero que se ubique, va con el position*/
+  width: 100%; /*ocupa todo el espacio de la fila en la parte de arriba*/
+  z-index: 1000; /*Para colocar un elemento atras (negativo), adelante(positivo)*/
+  box-shadow: 0 0 4px var(--colorSombras); /*para el marco , grosor y el color */
+  /*Si pongo padding creceratodo el menu*/
+}
+
+.menu{
+  width: 85%; /* Mi menu (lo que va adentro) ocupara del 100 al 85 % de espacio*/
+  margin: auto; /*centra el componente*/
+  display: flex; /*Distribucion y alineacion, activo para las sgt propiedades, achica todo el contenido*/
+  flex-direction: row; /*que este posicionado en fila - COLUMN: encolumna */
+  justify-content: space-between; /*hace que los espacios  de cada elemento sean equitativos*/
+  align-items: center; /*si pongo un texto dentro de un elemento, se centrara vertical (arriba y abajo )*/
+  font-family: 'Poppins';
+}
+
+.img-logo{
+  height: 3em; /*altura,Siempre se da dimensiones de altura no de anchira se deforma*/
+}
+
+.btn-menu{
+  display: none; /*Ocultamos el boton hamburguesa*/
+}
+
+.enlaces{ /*apuntaa todos los elementos que estan adentro*/
+  text-align: right;/* alineado Un poco a la derecha*/
+}
+
+.enlaces a{  /*Selector descendiente, apuntoa ala clase y a toda la etiqueta seleccionada*/
+  color: var(--colorParrafos);
+  text-decoration: none; /*quito el subrayado*/
+  font-size: .9em; /*tanaño de letra*/
+  padding: .7em;  /* espacio o Margen interno*/
+  font-weight: 500; /*negrita*/
+
+}
+
+/*Inicio de responsive WEB DESIGN*/
+@media screen and (max-width:1023px) {
+  .menu{ /*Ya n se pone DISPLAY:Flex porque ya lo puse en modo escritorio*/
+    flex-direction: column;/*se pone en forma vertical*/
+  }
+  .btn-menu{ /*hamburguesa*/
+    display:block; /*Visible la hamburguesa*/
+  }
+  .icono-menu{ /*hamburguesa*/
+    color:var(--colorPrimario);
+    font-size: 2em;
+   
+  }
+
+  .logo{ /*Clase q contiene el LOGO y el icono Hamburguesa*/
+    display: flex; /*Activador  par q se modifique*/
+    flex-direction: row; /*este en fila, uno al costado de otro*/
+    justify-content: space-between; /*haga un espacio*/
+    width: 100%; /*Es obligatorio para q lo anterior me haga caso*/
+    margin-top: 1em;
+  }
+  .enlaces{
+    display: flex; /*Activador  para q se modifiq*/
+    flex-direction: column; /*convertir en columna*/
+    text-align: center;
+
+  }
+}
+/*FIN de responsive WEB DESIGN*/
+/*-----------------------------------------------------------*/
+
+
+
+
+/*Fin del MENU*/
+
+.container{
+    padding-top: 3em;
+}
+
+.titulo-Principal2{
+   font-family: 'Poppins';  /* tipo de letra*/
+   text-transform: uppercase; /* a mayuscula*/
+   font-size: 1.3em;   /* tamaño de letra */
+   font-weight: 600; /* negrita, el  BOLT es estandar, mejor es de 1 a mas */
+
+    text-align: center;
+  
+}
+
+
+.titulo-Principal1{
+   font-family: 'Poppins';  /* tipo de letra*/
+   text-transform: uppercase; /* a mayuscula*/
+   font-size: 1.5em;   /* tamaño de letra */
+   font-weight: 700; /* negrita, el  BOLT es estandar, mejor es de 100 a 900 */
+   color: var(--colorPrimario);
+   text-align: center;
+  
+}
+
+.titulo-2{
+   font-family: 'Poppins';  /* tipo de letra*/
+   text-transform: uppercase; /* a mayuscula*/
+   font-size: 1.3em;   /* tamaño de letra */
+   font-weight: 600; /* negrita, el  BOLT es estandar, mejor es de 1 a mas */
+   margin-bottom: -.1em; /*MARGEN EXTERNO*/
+   
+ 
+}
+
+.titulo-1{
+   font-family: 'Poppins';  /* tipo de letra*/
+   text-transform: uppercase; /* a mayuscula*/
+   font-size: 1.5em;   /* tamaño de letra */
+   font-weight: 700; /* negrita, el  BOLT es estandar, mejor es de 100 a 900 */
+   color: var(--colorPrimario)
+ 
+}
+
+.parrafo{
+     text-align: justify; /*es como un word, que esta alineado a los costados */
+
+    font-size: .8em ; /* tamaño de letra */
+    font-family: 'Poppins';
+    margin: 50px 0px;
+}
+
+.boton{
+    
+    background-color: var(--colorPrimario);
+    color:#fff;
+    padding: .8em; /*(Margen INTERNO ) 2 es arriba y abajo -  4 es derecha e izquierda - si pongo 1 valor aplica en todo - pongo 4 valores  superior ,derecha , abajo , izquierda, sentido horario*/
+    border-radius: .5em; /* border circular*/
+    text-decoration: none; /*quita el subrayado*/
+    font-weight: 600; /*negrita*/
+ 
+    margin-right: .1em;  /*derecha espacio*/
+    margin-left: 2.4em; /*IZQUIERDA  espacio*/
+   margin-top: 30px;  
+   /* display: block; se convierte en bloque,ocupa toda la pagina y esta en filas
+    max-width: 180px; controlo la anchura
+    margin:auto; lo centro
+    margin-bottom: .8em; para la separaacion de ambos botones */ 
+}
+
+
+/*RESPONSIVE WEB DESIGN*/
+/*  -- min - width :  (pantallas grandes) .desde el movile 1200 hasta el infinito */
+
+ /* -- max-width : (pantallas pequeñas) de un celular a una tablet . de 0 a 1024px */
+@media screen and (max-width: 1024px){
+    body{
+        background-color: #fff;
+    }
+
+    .boton{
+        display: block;   /*se convierte en bloque,ocupa toda la pagina y esta en filas*/
+        max-width: 160px;   /*controlo la anchura dinamicamente como maximo a esa medida*/
+        margin: auto;  /*lo centro*/
+        margin-bottom: .8em;   /*para la separaacion de ambos botones */
+        text-align: center; /*Texto en el centro*/
+        
+    }
+}
+
+
+.boton:hover{  /* es una seudoclase, se usa para cuando pase el mouse , cambie de apariencia*/
+    background-color: var(--colorSecundario);
+    color: #fff;
+    cursor: pointer; /*obliga al mouse a que se transforme en una mano cuando pasa encima*/
+    transition: background-color 1s ease-in-out ; /*poner el mouse me cambiara el color*/
+    
+}
+
+/* Selector de etiqueta   --> Se us apara 1 formulario*/ 
+
+/*Inicio de FORMULARIO contactos*/
+.form{
+    background-color: #fff;
+    padding: 1em; /*margen interno para afuera*/
+    border-radius: .5em; /*Esquinas ovaldas*/
+    box-shadow: 1px 1px 6px var(--colorSombras); /*sombras*/
+    max-width: 800px;/*ya no crecera mas, controla dinamicammente com max a esa medida*/
+    margin: auto; /* se pone al medio de forma horizontal */
+}
+label{
+    font-size: .8em; /*letra tamaño*/
+    font-family: 'Poppins';
+    font-weight: 600 ; /*nerita*/
+    color:var(--colorPrimario);
+}
+.input, .caja{   /*Selector DESCENDIENTE , comparte propiedades las 2 clases*/
+    width: 100%; /*las cajas ocupan todo el espacio vertical del bootstrap*/
+    border-radius: .3em; /*grosor*/
+    border: 1px solid var(--colorPrimario); /*grosor , tipo de borde , color */
+    padding: .3em; /*si va punto es menor a 1 */
+    font-size: .8em;
+    font-family: 'Poppins'; 
+    margin-bottom: .7em; /*margen inferior*/ 
+}
+/*comentarios*/
+.caja{
+    min-height: 200px; /*controlo el tamaño de mi caja de texto*/
+    max-height: 250px; /*amplia como maximo*/
+}
+
+/*Color del boton, tamaño, etc*/
+.botonContacto{
+    width: 100%;
+    border-radius: .2em;
+    border: none;
+    background-color: var(--colorPrimario);
+    color:#fff;
+    padding: .4em;
+    font-family: 'Poppins';
+   /* transition: background-color 2s ease-in-out,color 2s ease-in-out; /*Entrada y salida*/
+}
+.botonContacto:hover{ /*CUANDO se acerca el mouse , cambia de color */
+    background-color: var(--colorSecundario);
+    color:#fff;
+    transition: background-color 1s ease-in-out; /*Entrada y salida del mouse*/
+}
+/*FIM de FORMULARIO contactos*/
+
+
+
+
+/*Formulario REGISTRATE*/
+.form3{
+     margin:0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+    
+}
+
+  .card{
+    background:#fff;
+    width:510px;/*Ancho del form*/
+    padding:25px;
+    border-radius:0px; /*Pone ccon esquinas el borde*/
+    
+    box-shadow: 4px 0px 8px var(--colorSombras);
+  }
+ .titulo{
+    color:#ff2b5b;
+    font-size:22px;
+    font-weight:bold;
+    margin-bottom:5px;
+    
+  }
+
+  .subtitulo{
+    color:#555;
+    margin-bottom:20px;
+    font-weight: 500;
+  }
+  select,
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"]{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border-radius:10px;
+    border:1px solid #ccc;
+    font-size:14px;
+    box-sizing:border-box;
+      font-family: 'Poppins'; 
+  }
+
+
+  .input2{   /*Selector DESCENDIENTE , comparte propiedades las 2 clases*/
+  font-family: 'Poppins';  /* tipo de letra*/
+   
+   font-weight: 500; /* negrita, el  BOLT es estandar, mejor es de 100 a 900 */
+  
+}
+
+.pregunta-contacto{
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.radios{
+  display: flex;
+  gap: 150px; 
+  margin: 10px 0 15px;
+}
+
+.radios label{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #444;
+}
+.radio1{ /*TAMAÑO*/
+ transform: scale(1.5); /* agranda */
+  margin-right: 6px;
+}
+/*RadioButton*/
+
+.terminos {
+  display: flex;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  font-size: 1em;
+  margin-bottom: 1.5em;
+}
+
+.terminos label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* texto negro normal */
+.negro {
+  color: #000;
+  font-weight: normal;
+}
+
+/* texto rojo como en la imagen */
+.rojo {
+  color: #ff004f;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* espacio del checkbox */
+.terminos input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+.radio-grande {
+  transform: scale(1.5); /* agranda */
+  margin-right: 6px;
+}
+
+/*Fin Radio Button*/
+
+
+
+
+
+
+  .btn{
+    width:100%;
+    padding:16px;
+    background:#ff0055;
+    color:#fff;
+    border:none;
+    border-radius:12px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 6px 12px rgba(255,0,85,0.3);
+  }
+
+  .btn:hover{
+    background:#e6004c;
+  }
+
+
+/* .icono{
+    color: yellow;
+} */
+
+
+
+
+/* ///////////////////////////////////////////////////////////////// */
+/* inicio HTML CURSOS*/
+/* ///////////////////////////////////////////////////////////////// */
+h1{
+    text-align: center;
+     margin-top: 1em;
+}
+
+/*En vez de usar bootStrap uso Grid y es adaptable*/
+.cards-grid{ /*Contenedro* Pirncipal */
+  display: grid; /*Activo para usar todos los componentes */
+  gap:2em; /*Espacio entre ambas rejillas*/
+  grid-template-columns: repeat(auto-fill, minmax(250px,1fr));/*Hacer columnas y tambien Filas - AutoFill: relleno automatico por fila y pasa abajo en automatico si hay mas - 250px : es el ancho de la tarjeta - */
+    margin-bottom: 5em;
+   
+
+}
+
+.card-Cursos{ /*Tarjeta de los cursos individual*/
+  background-color: #fff;
+  border-radius: .5em;
+  box-shadow: 0 0 4px var(--colorSombras);
+}
+
+.card-img img{ /* clase del card, usamos el componente IMG */
+  border-radius: .5em .5em 0 0; /*Solo redondeo 2 lados*/
+}
+
+.card-content{ /*Etiqueta card*/
+  padding: 1em;
+}
+
+.card-content a { /*Selector descendiente, apuntamos todos los enlaces q esta dentro*/
+  text-decoration: none; /*Quit el subrayado*/
+}
+.card-title{
+  font-family: 'Poppins';
+  font-size: 1.2em;
+  color:var(--colorTitulos);
+  text-align: center;
+  font-weight: 700;
+}
+
+.card-info{
+  font-family: 'Poppins';
+  font-size: 1em;
+  background-color:var(--colorPrimario);
+  color: #fff;;
+  padding: .5em;
+  border-radius: .5em;
+  text-align: center;
+  display: block; /*ocupa toda la tarjeta la fila*/
+}
+
+.card-info:hover{
+  background-color: var(--colorSecundario);
+  color: #fff;
+  transition: background-color .3s ease-in-out;
+}
+
+
+
+.btnCursos{
+    display: block;
+    margin: 40px auto;   /* centra el botón */
+    padding: 10px 25px;  /* tamaño interno */
+    border: 2px solid red;
+    background-color: white;
+    color: red;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+
+
+/* FIN HTML CURSOS*/
+/* ///////////////////////////////////////////////////////////////// */

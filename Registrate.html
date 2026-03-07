@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario Registrate</title>
+
+    <!-- Framework Boostrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+
+    <!-- Libreria de fuentes -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Libreria de Iconos FONTAWESOME -->
+    <script
+      src="https://kit.fontawesome.com/812c8ee19a.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Icono FAVICON para la pestaña del navegador -->
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" />
+
+    <!-- Hojade estilo CSS -->
+    <link rel="stylesheet" href="CSS/styles.css" />
+
+    <!-- Libreria De JQuery -->   <!-- Librerias Interna -->
+    <script src="js/jquery.js" ></script>
+  </head>
+  <body>
+
+
+
+
+
+      <!-- Con el class y un nombre usare una clase y el nombre del atributo , se usara eso en el CSS -->
+    <!-- <h1 class="titulo" > Bienvenidos a mi pagina web  </h1>  -->
+
+    <!-- GRID System BootStrap -->
+
+    <!-- Boton de whatsap    el target blank abre enlace a otra pagina, porq si no esta me abre en la misma pestaña y esta mal, RUTAS EXTERNAS-->
+    <a href="https://wa.link/uii11m" target="_blank">
+      <i class="fa-brands fa-whatsapp icono-whastapp"></i>
+    </a>
+ <!-- FIN DEL BOTON WHASAP  -->
+
+
+
+  <!-- Menu  DE NAVEGACION -->
+    <header id="header">
+      <nav class="menu">
+
+        <div class="logo">
+          <a href="#">
+            <img src="img/Logo.svg" alt="" class="img-fluid img-logo" />
+          </a>
+          
+          <a href="#" class="btn-menu" id="btn-menu">
+            <i class="fa-solid fa-bars icono-menu"></i>
+          </a>
+        </div>
+
+        <div class="enlaces" id="enlaces">
+          <a href="index.html">INICIO</a> 
+          <a href="cursos.html">CURSOS</a>
+          <a href="especializaciones.html">ESPECIALIZACIONES</a>
+          <a href="contactos.html">CONTACTOS</a>
+          <a href="Registrate.html">REGISTRO</a> 
+          <a href="#">LOGIN</a>
+        </div>
+
+      </nav>
+    </header>
+    <!-- Fin de Menu  -->
+
+
+
+<br>
+
+
+
+
+
+    <!-- Sistemas de rejillas, bootStrap -->
+    <article class="containerRegistrate">
+      <form action="#" method="post" class="form3">
+        <!-- 1 Fila con 1 columnas-->
+        <section class="row">
+          <!-- 1 Fila con 1 columnas-->
+          <!-- 1ra columna-->
+          <section class="col-xs-12 col-sm-12 col-md-12">
+            <div class="card">  <!--Comienza en una nueva línea y ocupa el ancho total de la página.-->
+              <div class="titulo">Regístrate aquí para más información</div>
+              <div class="subtitulo">Te contactaremos a la brevedad.</div>
+
+              <select>
+                <option value="option1">¿Que producto te interesa?</option>
+                <option value="option1">Carrera</option>
+                <option value="option1">Diplomado</option>
+                <option value="option1">Cursos</option>
+              </select>
+
+              <select name="" id="">
+                <option value="">¿Que carrera te gustaria estudiar?</option>
+                <option value="">PowerBI</option>
+                <option value="">Excel Basico</option>
+                <option value="">Sql Server</option>
+                <option value="">Analista de proyectos</option>
+                <option value="">SAP</option>
+                <option value="">Gestion del Portafolio</option>
+                <option value="">Excel Intermedio</option>
+                <option value="">Gestion de Proyectos</option>
+              </select>
+
+              <select name="" id="">
+                <option value="">Elige tu Campus</option>
+                <option value="">Lima Sur</option>
+                <option value="">Lima Norte</option>
+                <option value="">Lima Este</option>
+                <option value="">Lima Centro</option>
+                <option value="">Campus Villa el Salvador</option>
+                <option value="">Campus Lince</option>
+                <option value="">Campus Miraflores</option>
+                <option value="">Campus San juan de Miraflores</option>
+              </select>
+
+              <input type="text"   class="input2" placeholder="Apellidos y Nombres" required />
+              <input type="email"class="input2"  placeholder="Correo electrónico" required />
+              <input type="tel" class="input2" placeholder="Celular" required />
+
+              <div class="pregunta-contacto"> <!--Comienza en una nueva línea y ocupa el ancho total de la página.-->
+              <div class="titulo">
+                ¿Cómo nos comunicamos contigo?
+              </div>
+
+              <div class="radios">
+                <label> <input type="radio" name="contacto" class="radio1"/> WhatsApp </label>
+
+                <label> <input type="radio" name="contacto" class="radio1"/> LLamada </label>
+              </div>
+
+             <div class="terminos">
+              <label>
+                <input type="checkbox" class="radio-grande">
+                <span class="negro">Acepto las </span>
+                <a href="#" class="rojo">políticas de privacidad</a>
+                <span class="negro"> y los </span>
+                <a href="#" class="rojo">términos y condiciones</a>.
+              </label>
+            </div>
+
+              <button type="submit" class="btn">Enviar</button>
+            </div>
+          </section>
+        </section>
+      </form>
+    </article>
+
+        <!-- Librerias Externas -->
+     <script src="js/headroom.min.js"></script>
+     <script src="js/menu-flex.js"> </script>
+  </body>
+</html>

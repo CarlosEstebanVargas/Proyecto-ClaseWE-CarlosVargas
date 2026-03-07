@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulario Contacto</title>
+
+    <meta charset="UTF-8" />
+    <!-- es para que el navegador reconosca la tilde -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Es para que sea Responsive o adaptable a futuro
+     -->
+    <title>Document</title>
+
+    <!-- Framework Boostrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+
+    <!-- Libreria de fuentes -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Libreria de Iconos FONTAWESOME -->
+    <script
+      src="https://kit.fontawesome.com/812c8ee19a.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Icono FAVICON para la pestaña del navegador -->
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" />
+
+    <!-- Hojade estilo CSS -->
+    <link rel="stylesheet" href="CSS/styles.css" />
+
+    <!-- Libreria De JQuery -->   <!-- Librerias Interna -->
+    <script src="js/jquery.js" ></script>
+  </head>
+  <body>
+
+
+  <!-- Con el class y un nombre usare una clase y el nombre del atributo , se usara eso en el CSS -->
+    <!-- <h1 class="titulo" > Bienvenidos a mi pagina web  </h1>  -->
+
+    <!-- GRID System BootStrap -->
+
+    <!-- Boton de whatsap    el target blank abre enlace a otra pagina, porq si no esta me abre en la misma pestaña y esta mal, RUTAS EXTERNAS-->
+    <a href="https://wa.link/uii11m" target="_blank">
+      <i class="fa-brands fa-whatsapp icono-whastapp"></i>
+    </a>
+ <!-- FIN DEL BOTON WHASAP  -->
+
+
+
+  <!-- Menu  DE NAVEGACION -->
+    <header id="header">
+      <nav class="menu">
+
+        <div class="logo">
+          <a href="#">
+            <img src="img/Logo.svg" alt="" class="img-fluid img-logo" />
+          </a>
+          
+          <a href="#" class="btn-menu" id="btn-menu">
+            <i class="fa-solid fa-bars icono-menu"></i>
+          </a>
+        </div>
+
+        <div class="enlaces" id="enlaces">
+          <a href="index.html">INICIO</a> 
+          <a href="cursos.html">CURSOS</a>
+          <a href="especializaciones.html">ESPECIALIZACIONES</a>
+          <a href="contactos.html">CONTACTOS</a>
+          <a href="Registrate.html">REGISTRO</a> 
+          <a href="#">LOGIN</a>
+        </div>
+
+      </nav>
+    </header>
+    <!-- Fin de Menu  -->
+
+
+
+<br>
+
+
+
+
+
+
+    <!-- Sistemas de rejillas, bootStrap -->
+    <article class="containerContactos">
+      <form action="#" method="post" class="form">
+
+            <section class="row"> <!-- 1 Fila con 2 columnas-->
+     <!-- 2 columnas-->
+
+     <!-- 1ra columna-->
+              <section class="col-xs-12 col-sm-6 col-md-6">
+                  <img src="img/contacto.jpg" alt="" class="img-fluid" />
+              </section>
+     <!-- 2da columna-->
+              <section class="col-xs-12 col-sm-6 col-md-6">
+                    <label>Nombre: </label>     <!-- titulo de la caja texto-->
+                    <input type="text"  class="input" placeholder="ingrese su nombre" required >  <!-- caja de texto y placeholder apoyo visual de la caja y required: es obligatorio el ingreso-->
+
+                    <label>Correo: </label>     
+                    <input type="email"  class="input" placeholder="ingrese su nombre" required >
+
+                    <label>Celular: </label>    
+                    <input type="tel" class="input"  placeholder="ingrese su nombre" required >
+
+                    <textarea placeholder="Ingrese su mensaje" class="caja" required></textarea >
+                    <input type="submit" class="botonContacto" >  <!--value="registrar"  cambiar nombre q se muestra-->
+              </section>
+            </section>
+
+            <select>
+              <option value="option1"> Seleccione un Diplomado</option>
+              <option value="option1"> Programacion Web</option>
+              <option value="option1"> Analisis de Datos</option>
+              <option value="option1"> Backend</option>
+            </select>
+
+        </form>
+    </article>
+
+        <!-- Librerias Externas -->
+     <script src="js/headroom.min.js"></script>
+     <script src="js/menu-flex.js"> </script>
+  </body>
+</html>

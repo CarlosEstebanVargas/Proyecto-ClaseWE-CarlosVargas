@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- es para que el navegador reconosca la tilde -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Es para que sea Responsive o adaptable a futuro
+     -->
+    <title>Document</title>
+
+    <!-- Framework Boostrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+
+ <!-- Libreria de fuentes -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+<!-- Libreria de Iconos FONTAWESOME -->
+    <script
+      src="https://kit.fontawesome.com/812c8ee19a.js"
+      crossorigin="anonymous"
+    ></script>
+
+<!-- Icono FAVICON para la pestaña del navegador -->
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon" />
+
+<!-- Hojade estilo CSS -->
+    <link rel="stylesheet" href="CSS/styles.css" />
+
+<!-- Libreria De JQuery -->   <!-- Librerias Interna -->
+    <script src="js/jquery.js" ></script>
+
+  </head>
+  <body>
+    <!-- Con el class y un nombre usare una clase y el nombre del atributo , se usara eso en el CSS -->
+    <!-- <h1 class="titulo" > Bienvenidos a mi pagina web  </h1>  -->
+
+    <!-- GRID System BootStrap -->
+
+    <!-- Boton de whatsap    el target blank abre enlace a otra pagina, porq si no esta me abre en la misma pestaña y esta mal, RUTAS EXTERNAS-->
+    <a href="https://wa.link/uii11m" target="_blank">
+      <i class="fa-brands fa-whatsapp icono-whastapp"></i>
+    </a>
+ <!-- FIN DEL BOTON WHASAP  -->
+
+
+
+  <!-- Menu  DE NAVEGACION -->
+    <header id="header">
+      <nav class="menu">
+
+        <div class="logo">
+          <a href="#">
+            <img src="img/Logo.svg" alt="" class="img-fluid img-logo" />
+          </a>
+          
+          <a href="#" class="btn-menu" id="btn-menu">
+            <i class="fa-solid fa-bars icono-menu"></i>
+          </a>
+        </div>
+
+        <div class="enlaces" id="enlaces">
+          <a href="index.html">INICIO</a> 
+          <a href="cursos.html">CURSOS</a>
+          <a href="especializaciones.html">ESPECIALIZACIONES</a>
+          <a href="contactos.html">CONTACTOS</a>
+          <a href="Registrate.html">REGISTRO</a> 
+          <a href="#">LOGIN</a>
+        </div>
+
+      </nav>
+    </header>
+    <!-- Fin de Menu  -->
+
+
+
+<br>
+
+    <!-- TITULO GRID System de BootStrap -->
+
+    <article class="container">
+      <!--  COntainer, este centrada la pagina -->
+      <section class="row">
+        <!--  Se divide en 2 columnas : COLUMNA A -->
+        <section class="col-xs-12 col-sm-12 col-md-12">
+          <!-- xs: extra small, sm:small , md medium-->
+          <h2 class="titulo-Principal2">Servicios que</h2>
+          <!-- h2 y h1(grande) para titulo-->
+          <h1 class="titulo-Principal1">Ofrecemos</h1>
+        </section>
+      </section>
+    </article>
+    <!-- IMAGEN 1 -->
+
+    <article class="container">
+      <!--  COntainer, este centrada la pagina -->
+      <section class="row">
+        <!--  Se divide en 2 columnas : COLUMNA A -->
+        <section class="col-xs-12 col-sm-6 col-md-6">
+          <!-- xs: extra small, sm:small , md medium-->
+          <img src="img/card-web.jpg" alt="" class="img-fluid" />
+          <!-- clase para que se adapte a la pagina mi imagen-->
+        </section>
+
+        <!--  Se divide en 2 columnas : COLUMNA B -->
+
+        <section class="col-xs-12 col-sm-6 col-md-6">
+          <h2 class="titulo-2">La Mejor Calidad</h2>
+          <!-- h2 y h1(grande) para titulo-->
+          <h1 class="titulo-1">Diseño de Páginas Web</h1>
+
+          <p class="parrafo">
+            <!-- Etiqueta de parrafo -->
+            El <strong> Diseño de página web </strong> de su empresa es su carta
+            de presentación ante el mundo. La calidad de su sitio web tiene que
+            reflejar la calidad de sus productos y servicios.
+          </p>
+
+          <p class="parrafo">
+            <strong> Planificamos, diseñamos y desarrollamos la web </strong>
+            que se ajuste a las necesidades de su empresa.
+          </p>
+          <p class="parrafo">
+            Combinando estrategia, creatividad y diseño creamos sitios web que
+            buscan el mayor impacto a la hora de comunicar su negocio. La web
+            queda lista para el posicionamiento web en los buscadores.
+          </p>
+          <a href="#" class="boton">
+            Otros servicios
+            <i class="fa-solid fa-cart-shopping icono-servicio"></i>
+          </a>
+          <a href="#" class="boton">
+            Contactanos <i class="fa-brands fa-whatsapp icono"></i>
+          </a>
+        </section>
+      </section>
+    </article>
+
+    <!-- IMAGEN 2 -->
+
+    <article class="container">
+      <!--  COntainer, este centrada la pagina -->
+      <section class="row">
+        <!--  Se divide en 2 columnas : COLUMNA A -->
+        <section class="col-xs-12 col-sm-6 col-md-6">
+          <!-- xs: extra small, sm:small , md medium-->
+          <img src="img/card-appweb.jpg" alt="" class="img-fluid" />
+          <!-- clase para que se adapte a la pagina mi imagen-->
+        </section>
+
+        <!--  Se divide en 2 columnas : COLUMNA B -->
+
+        <section class="col-xs-12 col-sm-6 col-md-6">
+          <h2 class="titulo-2">La Mejor Calidad</h2>
+          <!-- h2 y h1(grande) para titulo-->
+          <h1 class="titulo-1">Desarrollo de software |</h1>
+          <h1 class="titulo-1">Aplicaciones web</h1>
+
+          <p class="parrafo">
+            <!-- Etiqueta de parrafo -->
+            Somos expertos en el desarrollo de aplicaciones web. Te ofrecemos
+            los mejores diseños, modernos y atractivos, para que puedas ofrecer
+            la mejor imagen de tu marca, a través de un proceso altamente
+            interactivo con tus clientes, y que significará la mejora y
+            actualización de cada uno de los procesos en los que ofreces tus
+            servicios.
+          </p>
+
+          <p class="parrafo">
+            Enfocamos el desarrollo de software en las necesidades de cada
+            empresa y realizamos el diseño enfocados en el usuario final y así
+            darle una mejor experiencia y facilidad que repercutirá en la
+            empresa en la productividad de cada uno de sus colaboradores ya que
+            tendrán la información centralizada y en tiempo real.
+          </p>
+
+          <a href="#" class="boton">
+            Otros servicios
+            <i class="fa-solid fa-cart-shopping icono-servicio"></i>
+          </a>
+          <a href="#" class="boton">
+            Contactanos <i class="fa-brands fa-whatsapp icono"></i>
+          </a>
+        </section>
+      </section>
+    </article>
+
+    <br />
+    <br />
+    <br />
+    <!-- IMAGEN 3 -->
+
+    <article class="container">
+      <!--  COntainer, este centrada la pagina -->
+      <section class="row">
+        <!--  Se divide en 2 columnas : COLUMNA A -->
+        <section class="col-xs-12 col-sm-6 col-md-6">
+          <!-- xs: extra small, sm:small , md medium-->
+          <img src="img/card-e-learning.jpg" alt="" class="img-fluid" />
+          <!-- clase para que se adapte a la pagina mi imagen-->
+        </section>
+        <!--  Se divide en 2 columnas : COLUMNA B -->
+        <section class="col-xs-12 col-sm-6 col-md-6">
+          <h2 class="titulo-2">La Mejor Calidad</h2>
+          <!-- h2 y h1(grande) para titulo-->
+          <h1 class="titulo-1">Aula virtual | E-Learning</h1>
+
+          <p class="parrafo">
+            <!-- Etiqueta de parrafo -->
+            Nos encargamos de diseñar una plataforma 100% personalizada, la cual
+            podrás crear y modificar como tu quieras. Siempre buscaremos la
+            mejor forma de adaptar el e-learning a tu empresa.
+          </p>
+
+          <p class="parrafo">
+            Podrás contar con una plataforma online de estudios ajustado a tus
+            necesidades.
+          </p>
+
+          <a href="#" class="boton">
+            Otros servicios
+            <i class="fa-solid fa-cart-shopping icono-servicio"></i>
+          </a>
+          <a href="#" class="boton">
+            Contactanos <i class="fa-brands fa-whatsapp icono"></i>
+          </a>
+        </section>
+      </section>
+    </article>
+
+    <!-- Librerias Externas -->
+     <script src="js/headroom.min.js"></script>
+     <script src="js/menu-flex.js"> </script>
+  </body>
+</html>
