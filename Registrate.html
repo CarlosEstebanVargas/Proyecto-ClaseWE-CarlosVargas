@@ -38,15 +38,13 @@
 
 
 
-
-
       <!-- Con el class y un nombre usare una clase y el nombre del atributo , se usara eso en el CSS -->
     <!-- <h1 class="titulo" > Bienvenidos a mi pagina web  </h1>  -->
 
     <!-- GRID System BootStrap -->
 
     <!-- Boton de whatsap    el target blank abre enlace a otra pagina, porq si no esta me abre en la misma pestaña y esta mal, RUTAS EXTERNAS-->
-    <a href="https://wa.link/uii11m" target="_blank">
+    <a href="https://wa.link/i9pbo0" target="_blank">
       <i class="fa-brands fa-whatsapp icono-whastapp"></i>
     </a>
  <!-- FIN DEL BOTON WHASAP  -->
@@ -90,78 +88,104 @@
 
     <!-- Sistemas de rejillas, bootStrap -->
     <article class="containerRegistrate">
-      <form action="#" method="post" class="form3">
+       <!-- Aqui va  el id para q tenga comunicacion con el script y el URl de la pagina  https://formspree.io/ -->
+        <!-- los componentes deben de tener  NAME Y VALUE  para enviar datos a tu MSN -->
+      <form  id="form3" action="https://formspree.io/f/mqeyvewr" method="POST" class="form3">
         <!-- 1 Fila con 1 columnas-->
         <section class="row">
           <!-- 1 Fila con 1 columnas-->
           <!-- 1ra columna-->
           <section class="col-xs-12 col-sm-12 col-md-12">
-            <div class="card">  <!--Comienza en una nueva línea y ocupa el ancho total de la página.-->
+          <div class="card">  <!--Comienza en una nueva línea y ocupa el ancho total de la página.-->
               <div class="titulo">Regístrate aquí para más información</div>
               <div class="subtitulo">Te contactaremos a la brevedad.</div>
 
-              <select>
-                <option value="option1">¿Que producto te interesa?</option>
-                <option value="option1">Carrera</option>
-                <option value="option1">Diplomado</option>
-                <option value="option1">Cursos</option>
+              <select name="producto">
+                <option value="">¿Que producto te interesa?</option>
+                <option value="Carrera">Carrera</option>
+                <option value="Diplomado">Diplomado</option>
+                <option value="Cursos">Cursos</option>
               </select>
 
-              <select name="" id="">
+              <select name="carrera" id="">
                 <option value="">¿Que carrera te gustaria estudiar?</option>
-                <option value="">PowerBI</option>
-                <option value="">Excel Basico</option>
-                <option value="">Sql Server</option>
-                <option value="">Analista de proyectos</option>
-                <option value="">SAP</option>
-                <option value="">Gestion del Portafolio</option>
-                <option value="">Excel Intermedio</option>
-                <option value="">Gestion de Proyectos</option>
+                <option value="PowerBI">PowerBI</option>
+                <option value="Excel Basico">Excel Basico</option>
+                <option value="Sql Server">Sql Server</option>
+                <option value="Analista de proyectos">Analista de proyectos</option>
+                <option value="SAP">SAP</option>
+                <option value="Gestion del Portafolio">Gestion del Portafolio</option>
+                <option value="Excel Intermedio">Excel Intermedio</option>
+                <option value="Gestion de Proyectos">Gestion de Proyectos</option>
               </select>
 
-              <select name="" id="">
+              <select name="campus" id="">
                 <option value="">Elige tu Campus</option>
-                <option value="">Lima Sur</option>
-                <option value="">Lima Norte</option>
-                <option value="">Lima Este</option>
-                <option value="">Lima Centro</option>
-                <option value="">Campus Villa el Salvador</option>
-                <option value="">Campus Lince</option>
-                <option value="">Campus Miraflores</option>
-                <option value="">Campus San juan de Miraflores</option>
+                <option value="Lima Sur">Lima Sur</option>
+                <option value="Lima Norte">Lima Norte</option>
+                <option value="Lima Este">Lima Este</option>
+                <option value="Lima Centro">Lima Centro</option>
+                <option value="Campus Villa el Salvador">Campus Villa el Salvador</option>
+                <option value="Campus Lince">Campus Lince</option>
+                <option value="Campus Miraflores">Campus Miraflores</option>
+                <option value="Campus San juan de Miraflores">Campus San juan de Miraflores</option>
               </select>
 
-              <input type="text"   class="input2" placeholder="Apellidos y Nombres" required />
-              <input type="email"class="input2"  placeholder="Correo electrónico" required />
-              <input type="tel" class="input2" placeholder="Celular" required />
+              <input type="text"  name="nombre" class="input2" placeholder="Apellidos y Nombres" required />
+              <input type="email" name="correo" class="input2"  placeholder="Correo electrónico" required />
+              <input type="tel" name="celular" class="input2" placeholder="Celular" required />
 
               <div class="pregunta-contacto"> <!--Comienza en una nueva línea y ocupa el ancho total de la página.-->
-              <div class="titulo">
-                ¿Cómo nos comunicamos contigo?
-              </div>
+                  <div class="titulo">
+                    ¿Cómo nos comunicamos contigo?
+                  </div>
 
-              <div class="radios">
-                <label> <input type="radio" name="contacto" class="radio1"/> WhatsApp </label>
+                  <div class="radios">
+                    <label> <input type="radio" name="contacto" value="WhatsApp" class="radio1"/> WhatsApp </label>
 
-                <label> <input type="radio" name="contacto" class="radio1"/> LLamada </label>
-              </div>
+                    <label> <input type="radio" name="contacto" value="Llamada" class="radio1"/> LLamada </label>
+                  </div>
 
-             <div class="terminos">
-              <label>
-                <input type="checkbox" class="radio-grande">
-                <span class="negro">Acepto las </span>
-                <a href="#" class="rojo">políticas de privacidad</a>
-                <span class="negro"> y los </span>
-                <a href="#" class="rojo">términos y condiciones</a>.
-              </label>
+                <div class="terminos">
+                  <label>
+                    <input type="checkbox" name="terminos" value="Aceptado" class="radio-grande">
+                    <span class="negro">Acepto las </span>
+                    <a href="#" class="rojo">políticas de privacidad</a>
+                    <span class="negro"> y los </span>
+                    <a href="#" class="rojo">términos y condiciones</a>.
+                  </label>
+                </div>
+
+                  <button type="submit" class="btn">Enviar</button>
             </div>
-
-              <button type="submit" class="btn">Enviar</button>
-            </div>
+          </div>
           </section>
         </section>
       </form>
     </article>
+
+
+    <script>
+        const $form = document.querySelector('#form3')
+
+        $form.addEventListener('submit', handleSubmit)
+
+        async function handleSubmit(event) {
+          event.preventDefault()
+          const form = new FormData(this)
+          const response = await fetch(this.action, {
+            method: this.method,
+            body: form,
+            headers: {
+              'Accept': 'application/json'
+            }
+          })
+          if (response.ok) {
+            this.reset()
+            alert('Gracias por contactarme, te escribiré pronto')
+          }
+        }
+    </script>
 
         <!-- Librerias Externas -->
      <script src="js/headroom.min.js"></script>
